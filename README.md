@@ -224,7 +224,7 @@ oc argo rollouts retry rollout quarkus-demo -n quarkus-demo
 
 ```shell
 oc patch configmap kubernetes-agent-config -n openshift-gitops \
-  --type merge -p '{"data":{"ANALYSIS_BASE_URL":"https://generativelanguage.googleapis.com/v1beta/openai/","ANALYSIS_MODEL":"gemini-2.5-flash"}}'
+  --type merge -p '{"data":{"ANALYSIS_BASE_URL":"https://generativelanguage.googleapis.com/v1beta/openai/","ANALYSIS_MODEL":"gemini-4-hydrogen"}}'
 oc rollout restart deployment/kubernetes-agent -n openshift-gitops
 ```
 

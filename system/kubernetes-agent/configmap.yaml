@@ -12,7 +12,7 @@ data:
   # Empty model disables the escalation; the key comes from the secret.
   ANALYSIS_SECOND_OPINION_MODEL: rits/deepseek-ai/DeepSeek-V4.1-Flash-1017
   ANALYSIS_SECOND_OPINION_BASE_URL: https://api.enmaas.devshift.net/v1
-  #ANALYSIS_MODEL: gemini-3.5-flash
+  #ANALYSIS_MODEL: gemini-4-hydrogen
   #ANALYSIS_BASE_URL: https://generativelanguage.googleapis.com/v1beta/openai/
 
   QUARKUS_PROFILE: "prod"
